@@ -6,16 +6,16 @@
 </p>
 
 <!-- THRONE:START -->
-<p align="center"><img src="assets/throne.svg?v=bba6c0f456" width="100%" alt="The Star Throne — current rulers"></p>
+<p align="center"><img src="assets/throne.svg?v=2b846a0061" width="100%" alt="The Star Throne — current rulers"></p>
 
 ## ⚔️ The Thrones
 
 | Throne | Account age | Ruler | Power | Reign | Next in line |
 |---|---|---|---|---|---|
-| 👑 **Emperor** | any age | <img src="https://github.com/Sinketsu.png?size=40" width="20" height="20" alt=""> [@Sinketsu](https://github.com/Sinketsu) | ★ 9 | 52 days | [@Proger0014](https://github.com/Proger0014) ★8 <sub>(needs +2)</sub> |
+| 👑 **Emperor** | any age | <img src="https://github.com/Sinketsu.png?size=40" width="20" height="20" alt=""> [@Sinketsu](https://github.com/Sinketsu) | ★ 9 | 52 days | [@Proger0014](https://github.com/Proger0014) ★9 <sub>(needs +1)</sub> |
 | 🐣 **Hatchlings** | < 1 year | *vacant — star to claim* | — | — | — |
 | 🗡️ **Squires** | 1–3 years | *vacant — star to claim* | — | — | — |
-| 🛡️ **Knights** | 3–7 years | <img src="https://github.com/Proger0014.png?size=40" width="20" height="20" alt=""> [@Proger0014](https://github.com/Proger0014) | ★ 8 | 65 days | [@UnKnownHelp69](https://github.com/UnKnownHelp69) ★3 <sub>(needs +6)</sub> |
+| 🛡️ **Knights** | 3–7 years | <img src="https://github.com/Proger0014.png?size=40" width="20" height="20" alt=""> [@Proger0014](https://github.com/Proger0014) | ★ 9 | 65 days | [@UnKnownHelp69](https://github.com/UnKnownHelp69) ★3 <sub>(needs +7)</sub> |
 | 🐉 **Ancients** | 7+ years | <img src="https://github.com/Sinketsu.png?size=40" width="20" height="20" alt=""> [@Sinketsu](https://github.com/Sinketsu) | ★ 9 | 52 days | — |
 
 <sub>4 contenders in the realm — 🐣 0 · 🗡️ 0 · 🛡️ 3 · 🐉 1 · last battle 2026-10-14</sub>
